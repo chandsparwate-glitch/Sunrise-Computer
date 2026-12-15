@@ -1,4 +1,5 @@
 import "./globals.css";
+import WebsiteLayout from "./WebsiteLayout";
 import Navbar from "@/components/Navbar";
 import TopNotification from "@/components/TopNotification";
 import Footer from "@/components/Footer";
@@ -29,16 +30,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="main-body">
-        <Navbar />
-        <TopNotification />
-
-        <main className="main-content">
+        <WebsiteLayout
+          header={<><Navbar /><TopNotification /></>}
+          footer={<><GoogleReviews /><Footer /><FloatingButtons /></>}
+        >
           {children}
-        </main>
-
-        <GoogleReviews />
-        <Footer />
-        <FloatingButtons />
+        </WebsiteLayout>
       </body>
     </html>
   );

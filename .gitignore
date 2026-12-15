@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+/ai-photo/
+/auth.json
+/auto-card.js
+/login-and-fetch.js.js
+/Install_Photo_AI.ps1
+/farmer-card.html
+/eng.traineddata
+/public/webviewer/
+.env*
